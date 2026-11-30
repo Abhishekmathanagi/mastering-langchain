@@ -1,0 +1,71 @@
+
+# Core LangChain
+langchain
+langchain-core
+langchain-community
+langchain-classic
+
+# LLM Providers
+langchain-openai
+langchain-google-genai
+langchain-anthropic
+langchain-groq
+langchain-huggingface
+langchain-ollama
+
+# Environment & Configuration
+python-dotenv
+pydantic
+pydantic-settings
+
+# API Development
+fastapi
+uvicorn
+httpx
+requests
+
+# Document Loading & Processing
+pypdf
+pymupdf
+python-docx
+unstructured
+beautifulsoup4
+lxml
+
+# Embeddings & Machine Learning
+sentence-transformers
+transformers
+torch
+numpy
+scikit-learn
+
+# Vector Databases
+faiss-cpu
+chromadb
+pinecone-client
+
+
+
+# Data Processing
+pandas
+
+# Database
+sqlalchemy
+
+# Jupyter Notebook
+jupyter
+ipykernel
+
+# Search & Retrieval
+duckduckgo-search
+wikipedia
+
+# Evaluation & Monitoring
+ragas
+langsmith
+
+# Utilities
+tqdm
+tenacity
+orjson
+rich
