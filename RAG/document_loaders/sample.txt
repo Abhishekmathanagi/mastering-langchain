@@ -1,0 +1,23 @@
+# Artificial Intelligence – Sample Learning Document
+
+Artificial Intelligence is a branch of computer science that focuses on building machines capable of performing tasks that typically require human intelligence.
+
+Machine Learning is a subset of Artificial Intelligence. It enables computers to learn patterns from data and make predictions without being explicitly programmed for every task.
+
+Deep Learning is a subset of Machine Learning that uses artificial neural networks with multiple layers. It is widely used in image recognition, speech processing, and natural language processing.
+
+Generative AI is a technology that can generate new content such as text, images, audio, and code. Popular applications include ChatGPT, Google Gemini, and other AI-powered assistants.
+
+Large Language Models (LLMs) are trained on massive amounts of text data. They understand and generate human-like language based on the context provided to them.
+
+LangChain is a framework used to build applications powered by language models. It provides components such as prompt templates, document loaders, output parsers, and retrievers.
+
+Document Loaders are responsible for loading data from different sources such as PDF files, text files, CSV files, and websites. They convert the loaded information into a standard Document format.
+
+Retrieval-Augmented Generation (RAG) combines information retrieval with language generation. It allows an AI application to retrieve relevant information from external documents before generating an answer.
+
+Embeddings represent text as numerical vectors. These vectors help computers understand semantic relationships between words, sentences, and documents.
+
+Vector Databases store and retrieve vector embeddings efficiently. They are commonly used in semantic search and RAG applications.
+
+The future of Artificial Intelligence will involve more intelligent assistants, automated workflows, personalized education, and advanced problem-solving systems.
