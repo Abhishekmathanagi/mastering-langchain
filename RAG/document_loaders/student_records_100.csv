@@ -1,0 +1,101 @@
+student_id,name,age,grade,subject,marks,attendance_percentage
+STU001,Aarav Sharma,14,9,Mathematics,63,75
+STU002,Ananya Reddy,15,10,Science,70,86
+STU003,Ishaan Patel,16,11,English,77,97
+STU004,Diya Nair,17,9,Computer Science,84,77
+STU005,Arjun Kumar,14,10,Social Studies,91,88
+STU006,Meera Iyer,15,11,Mathematics,98,99
+STU007,Rohan Gupta,16,9,Science,54,79
+STU008,Saanvi Rao,17,10,English,61,90
+STU009,Kabir Singh,14,11,Computer Science,68,70
+STU010,Aadhya Das,15,9,Social Studies,75,81
+STU011,Vihaan Joshi,16,10,Mathematics,82,92
+STU012,Ira Menon,17,11,Science,89,72
+STU013,Reyansh Verma,14,9,English,96,83
+STU014,Myra Shah,15,10,Computer Science,52,94
+STU015,Advik Rao,16,11,Social Studies,59,74
+STU016,Sara Khan,17,9,Mathematics,66,85
+STU017,Krishna Reddy,14,10,Science,73,96
+STU018,Tara Kapoor,15,11,English,80,76
+STU019,Dev Malhotra,16,9,Computer Science,87,87
+STU020,Nisha Pillai,17,10,Social Studies,94,98
+STU021,Aarav Sharma,14,11,Mathematics,50,78
+STU022,Ananya Reddy,15,9,Science,57,89
+STU023,Ishaan Patel,16,10,English,64,100
+STU024,Diya Nair,17,11,Computer Science,71,80
+STU025,Arjun Kumar,14,9,Social Studies,78,91
+STU026,Meera Iyer,15,10,Mathematics,85,71
+STU027,Rohan Gupta,16,11,Science,92,82
+STU028,Saanvi Rao,17,9,English,99,93
+STU029,Kabir Singh,14,10,Computer Science,55,73
+STU030,Aadhya Das,15,11,Social Studies,62,84
+STU031,Vihaan Joshi,16,9,Mathematics,69,95
+STU032,Ira Menon,17,10,Science,76,75
+STU033,Reyansh Verma,14,11,English,83,86
+STU034,Myra Shah,15,9,Computer Science,90,97
+STU035,Advik Rao,16,10,Social Studies,97,77
+STU036,Sara Khan,17,11,Mathematics,53,88
+STU037,Krishna Reddy,14,9,Science,60,99
+STU038,Tara Kapoor,15,10,English,67,79
+STU039,Dev Malhotra,16,11,Computer Science,74,90
+STU040,Nisha Pillai,17,9,Social Studies,81,70
+STU041,Aarav Sharma,14,10,Mathematics,88,81
+STU042,Ananya Reddy,15,11,Science,95,92
+STU043,Ishaan Patel,16,9,English,51,72
+STU044,Diya Nair,17,10,Computer Science,58,83
+STU045,Arjun Kumar,14,11,Social Studies,65,94
+STU046,Meera Iyer,15,9,Mathematics,72,74
+STU047,Rohan Gupta,16,10,Science,79,85
+STU048,Saanvi Rao,17,11,English,86,96
+STU049,Kabir Singh,14,9,Computer Science,93,76
+STU050,Aadhya Das,15,10,Social Studies,100,87
+STU051,Vihaan Joshi,16,11,Mathematics,56,98
+STU052,Ira Menon,17,9,Science,63,78
+STU053,Reyansh Verma,14,10,English,70,89
+STU054,Myra Shah,15,11,Computer Science,77,100
+STU055,Advik Rao,16,9,Social Studies,84,80
+STU056,Sara Khan,17,10,Mathematics,91,91
+STU057,Krishna Reddy,14,11,Science,98,71
+STU058,Tara Kapoor,15,9,English,54,82
+STU059,Dev Malhotra,16,10,Computer Science,61,93
+STU060,Nisha Pillai,17,11,Social Studies,68,73
+STU061,Aarav Sharma,14,9,Mathematics,75,84
+STU062,Ananya Reddy,15,10,Science,82,95
+STU063,Ishaan Patel,16,11,English,89,75
+STU064,Diya Nair,17,9,Computer Science,96,86
+STU065,Arjun Kumar,14,10,Social Studies,52,97
+STU066,Meera Iyer,15,11,Mathematics,59,77
+STU067,Rohan Gupta,16,9,Science,66,88
+STU068,Saanvi Rao,17,10,English,73,99
+STU069,Kabir Singh,14,11,Computer Science,80,79
+STU070,Aadhya Das,15,9,Social Studies,87,90
+STU071,Vihaan Joshi,16,10,Mathematics,94,70
+STU072,Ira Menon,17,11,Science,50,81
+STU073,Reyansh Verma,14,9,English,57,92
+STU074,Myra Shah,15,10,Computer Science,64,72
+STU075,Advik Rao,16,11,Social Studies,71,83
+STU076,Sara Khan,17,9,Mathematics,78,94
+STU077,Krishna Reddy,14,10,Science,85,74
+STU078,Tara Kapoor,15,11,English,92,85
+STU079,Dev Malhotra,16,9,Computer Science,99,96
+STU080,Nisha Pillai,17,10,Social Studies,55,76
+STU081,Aarav Sharma,14,11,Mathematics,62,87
+STU082,Ananya Reddy,15,9,Science,69,98
+STU083,Ishaan Patel,16,10,English,76,78
+STU084,Diya Nair,17,11,Computer Science,83,89
+STU085,Arjun Kumar,14,9,Social Studies,90,100
+STU086,Meera Iyer,15,10,Mathematics,97,80
+STU087,Rohan Gupta,16,11,Science,53,91
+STU088,Saanvi Rao,17,9,English,60,71
+STU089,Kabir Singh,14,10,Computer Science,67,82
+STU090,Aadhya Das,15,11,Social Studies,74,93
+STU091,Vihaan Joshi,16,9,Mathematics,81,73
+STU092,Ira Menon,17,10,Science,88,84
+STU093,Reyansh Verma,14,11,English,95,95
+STU094,Myra Shah,15,9,Computer Science,51,75
+STU095,Advik Rao,16,10,Social Studies,58,86
+STU096,Sara Khan,17,11,Mathematics,65,97
+STU097,Krishna Reddy,14,9,Science,72,77
+STU098,Tara Kapoor,15,10,English,79,88
+STU099,Dev Malhotra,16,11,Computer Science,86,99
+STU100,Nisha Pillai,17,9,Social Studies,93,79
